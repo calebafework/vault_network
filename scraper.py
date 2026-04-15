@@ -123,8 +123,8 @@ def scrape_tables():
             "code":          row_data[0],
             "date":          row_data[1],
             "state":         row_data[2],
-            "ftds":          row_data[3],
-            "registrations": row_data[4]
+            "ftds":          int(row_data[3]),
+            "registrations": int(row_data[4])
         })
 
     print(f"\nTotal rows scraped: {len(all_data)}")
