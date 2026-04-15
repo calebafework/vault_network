@@ -1,0 +1,121 @@
+[
+    {
+        "code": "AFF001",
+        "date": "Dec 1, 2024",
+        "state": "AL",
+        "ftds": "1",
+        "registrations": "14"
+    },
+    {
+        "code": "AFF001",
+        "date": "Jan 9, 2025",
+        "state": "AL",
+        "ftds": "7",
+        "registrations": "30"
+    },
+    {
+        "code": "AFF002",
+        "date": "Jul 7, 2024",
+        "state": "AL",
+        "ftds": "6",
+        "registrations": "23"
+    },
+    {
+        "code": "AFF004",
+        "date": "Aug 12, 2024",
+        "state": "AL",
+        "ftds": "3",
+        "registrations": "25"
+    },
+    {
+        "code": "AFF004",
+        "date": "Dec 13, 2024",
+        "state": "AL",
+        "ftds": "8",
+        "registrations": "27"
+    },
+    {
+        "code": "AFF005",
+        "date": "Aug 10, 2024",
+        "state": "AL",
+        "ftds": "5",
+        "registrations": "17"
+    },
+    {
+        "code": "AFF001",
+        "date": "Sep 2, 2024",
+        "state": "AZ",
+        "ftds": "2",
+        "registrations": "12"
+    },
+    {
+        "code": "AFF001",
+        "date": "Oct 17, 2024",
+        "state": "AZ",
+        "ftds": "0",
+        "registrations": "6"
+    },
+    {
+        "code": "AFF001",
+        "date": "Dec 11, 2024",
+        "state": "AZ",
+        "ftds": "2",
+        "registrations": "18"
+    },
+    {
+        "code": "AFF002",
+        "date": "Aug 20, 2024",
+        "state": "AZ",
+        "ftds": "0",
+        "registrations": "3"
+    },
+    {
+        "code": "AFF003",
+        "date": "Dec 27, 2024",
+        "state": "AZ",
+        "ftds": "3",
+        "registrations": "26"
+    },
+    {
+        "code": "AFF005",
+        "date": "Aug 29, 2024",
+        "state": "AZ",
+        "ftds": "12",
+        "registrations": "40"
+    },
+    {
+        "code": "AFF007",
+        "date": "Nov 7, 2024",
+        "state": "AZ",
+        "ftds": "3",
+        "registrations": "36"
+    },
+    {
+        "code": "AFF001",
+        "date": "Aug 26, 2024",
+        "state": "CA",
+        "ftds": "0",
+        "registrations": "4"
+    },
+    {
+        "code": "AFF001",
+        "date": "Sep 6, 2024",
+        "state": "CA",
+        "ftds": "7",
+        "registrations": "39"
+    },
+    {
+        "code": "AFF001",
+        "date": "Sep 21, 2024",
+        "state": "CA",
+        "ftds": "5",
+        "registrations": "21"
+    },
+    {
+        "code": "AFF001",
+        "date": "Nov 18, 2024",
+        "state": "CA",
+        "ftds": "10",
+        "registrations": "35"
+    }
+]

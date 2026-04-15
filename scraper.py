@@ -6,9 +6,14 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.keys import Keys
 from dotenv import load_dotenv
 import pandas as pd
+import json
 import os
 import time
 import tempfile
+# --------------------------
+# This is achieving the goal but not entirely, it only grabs the visible rows in the table. It cannot scroll to the rest of the rows.
+# --------------------------
+
 
 # Load credentials from .env
 load_dotenv()
@@ -103,29 +108,36 @@ def scrape_tables():
             continue
 
         seen_rows.add(row_key)
-        all_data.append(row_data)
-        print(f"Row {len(all_data)}: {row_data}")
+
+        #       example output
+        # [
+        #     {
+        #         "date": "2024-07-01",
+        #         "code": "AFF009",
+        #         "registrations": 35,
+        #         "ftds": 6,
+        #         "state": "TX"
+        #     }
+        # ]
+        all_data.append({
+            "code":          row_data[0],
+            "date":          row_data[1],
+            "state":         row_data[2],
+            "ftds":          row_data[3],
+            "registrations": row_data[4]
+        })
 
     print(f"\nTotal rows scraped: {len(all_data)}")
 
     if all_data:
-        df = pd.DataFrame(all_data, columns=["code", "date", "state", "ftd", "registrations"])
-        df.to_csv("output.csv", index=False)
-        print("Saved to output.csv")
+        with open("output.json", "w") as f:
+            json.dump(all_data, f, indent=4)
+        print("Saved to output.json")
     else:
         print("No data found")
 
     return all_data
-#       example output
-    # [
-    #     {
-    #         "date": "2024-07-01",
-    #         "code": "AFF009",
-    #         "registrations": 35,
-    #         "ftds": 6,
-    #         "state": "TX"
-    #     }
-    # ]
+
 
 def debug_cell_ids():
     cells = driver.find_elements(By.CSS_SELECTOR, "[data-automation-id^='sn-table-cell-']")
